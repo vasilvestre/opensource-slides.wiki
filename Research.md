@@ -1,5 +1,12 @@
 # Motivation
 
+- Sensation d'appartenir à plus qu'une entreprise
+- Sensation d'aider plus qu'une entreprise
+- Sensation d'oeuvrer pour la communauté
+- Apprendre sur une technologie
+- Être acteur des outils qu'on utilise
+- Faire de son outil ce dont on rêvait
+
 ## Premières PR
 
 ### Première année de dev !
