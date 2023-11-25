@@ -2,6 +2,8 @@
 
 - Open collective APIP 2.7 : https://opencollective.com/api-platform/projects/27-lts
 
+![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/1bb916fc-d4fc-4dd1-9ed3-4d7aac25e2df)
+
 Première PR :
 PHP cs fixer mais soyuka me dit que le code pourrait être cassé. Risky rules !
 
