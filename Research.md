@@ -13,6 +13,15 @@ https://github.com/EasyCorp/EasyAdminBundle/pull/2998 => Compat vers PHP 7.4
 ### Troisième année
 https://github.com/symfony/symfony-docs/pull/13701 => Ajout du @Ignore à la doc
 ### Quatrième & cinquième
+https://github.com/symfony/symfony/pull/38007 => Ajout du AMQP**S**
+https://github.com/symfony/symfony-docs/pull/14250 => et sa doc !
+#### Ma préférée
+https://github.com/symfony/symfony/pull/38257
+![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/cb122761-bfa2-4f6a-8115-6dd6c5deb7ee)
+![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/79246afb-2ab5-419d-bca0-192f193d031d)
+https://github.com/symfony/symfony/pull/38321 => PR pour fix
+https://github.com/symfony/symfony/issues/38320 => Explication du problème
+
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/0da87e8a-0401-4452-babf-bde6c213a92a)
 
 ## LA PR(s)
