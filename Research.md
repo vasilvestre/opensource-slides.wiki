@@ -1,4 +1,19 @@
-# La(es) PR(s)
+# Motivation
+
+## Premières PR
+
+### Première année de dev !
+https://github.com/JetBrains/swot/pull/1705
+### Deuxième année de dev
+https://github.com/rectorphp/rector/pull/1041 => PR en doublon.. :(
+![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/14da6450-0798-4000-b1fc-ff2d5b743a64)
+https://github.com/rectorphp/rector/pull/1651
+https://github.com/FriendsOfSylius/SyliusImportExportPlugin/pull/199
+https://github.com/EasyCorp/EasyAdminBundle/pull/2998 => Compat vers PHP 7.4
+### Troisième année
+
+
+## LA PR(s)
 
 - Open collective APIP 2.7 : https://opencollective.com/api-platform/projects/27-lts
 
