@@ -6,14 +6,14 @@ Première PR :
 PHP cs fixer mais soyuka me dit que le code pourrait être cassé. Risky rules !
 
 ___
-CS : https://github.com/api-platform/core/pull/5905
+### CS : https://github.com/api-platform/core/pull/5905
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/33d3140f-3227-4033-9185-062420ca5078)
 ___
-PHP STAN : https://github.com/api-platform/core/pull/5906
+### PHP STAN : https://github.com/api-platform/core/pull/5906
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/12410163-7426-4f5e-be42-26dc01644f4d)
 ___
-PHP UNIT : https://github.com/api-platform/core/pull/5907
+### PHP UNIT : https://github.com/api-platform/core/pull/5907
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/a1a2e728-0776-4eaa-9e95-2bbeb2d8a821)
 ___
-PR behat : https://github.com/api-platform/core/pull/5953
+### PR behat : https://github.com/api-platform/core/pull/5953
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/0eabb0d4-a985-42ad-b35b-afde4956851a)
