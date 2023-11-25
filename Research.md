@@ -11,7 +11,9 @@ https://github.com/rectorphp/rector/pull/1651
 https://github.com/FriendsOfSylius/SyliusImportExportPlugin/pull/199
 https://github.com/EasyCorp/EasyAdminBundle/pull/2998 => Compat vers PHP 7.4
 ### Troisième année
-
+https://github.com/symfony/symfony-docs/pull/13701 => Ajout du @Ignore à la doc
+### Quatrième & cinquième
+![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/0da87e8a-0401-4452-babf-bde6c213a92a)
 
 ## LA PR(s)
 
