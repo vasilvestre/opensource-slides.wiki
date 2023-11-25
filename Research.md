@@ -21,7 +21,11 @@ https://github.com/symfony/symfony/pull/38257
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/79246afb-2ab5-419d-bca0-192f193d031d)
 https://github.com/symfony/symfony/pull/38321 => PR pour fix
 https://github.com/symfony/symfony/issues/38320 => Explication du problème
-
+https://github.com/EasyCorp/EasyAdminBundle/pull/4275 => Contrib doc
+#### PHP 8 et Github Action
+https://github.com/FriendsOfSymfony/FOSOAuthServerBundle/pull/675 => Upgrade PHP 8
+https://github.com/FriendsOfSymfony/oauth2-php/pull/125 => Use github action, remove travis, drop phpunit 4 support and support PHP 8.0
+### Et pour Sylius
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/0da87e8a-0401-4452-babf-bde6c213a92a)
 
 ## LA PR(s)
