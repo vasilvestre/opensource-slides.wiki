@@ -45,6 +45,10 @@ https://github.com/FriendsOfSymfony/oauth2-php/pull/125 => Use github action, re
 
 ### "Vie active"
 https://github.com/Sylius/Sylius/pull/14818 => Amélioration du SEO, investigation, collaboration
+https://github.com/FriendsOfSylius
+
+[SyliusImportExportPlugin](https://github.com/FriendsOfSylius/SyliusImportExportPlugin)
+![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/12f8b950-144a-4c3d-a13b-ddb4f4c26a12)
 
 ### Bonus
 https://github.com/RageCage64/is-even/pull/24 :D 
