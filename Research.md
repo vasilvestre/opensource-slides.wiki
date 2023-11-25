@@ -43,10 +43,18 @@ https://github.com/FriendsOfSymfony/oauth2-php/pull/125 => Use github action, re
 ### Et pour Sylius
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/0da87e8a-0401-4452-babf-bde6c213a92a)
 
+### "Vie active"
+https://github.com/Sylius/Sylius/pull/14818 => Amélioration du SEO, investigation, collaboration
 
 ### Bonus
 https://github.com/RageCage64/is-even/pull/24 :D 
-
+```PHP
+<?php declare(strict_types=1);
+function isEven(int $x) {
+    return !($x & 1);
+}
+?>
+```
 ## LA PR(s)
 
 - Open collective APIP 2.7 : https://opencollective.com/api-platform/projects/27-lts
