@@ -66,6 +66,29 @@ function isEven(int $x) {
 }
 ?>
 ```
+
+## Total de PR closes
+
+|Repo|Nb|Accepté|Refusé|
+|symplify/package-builder|1||x|
+|shopsys/coding-standards|1||x|
+|Dukecity/CommandSchedulerBundle|1|x||
+|FriendsOfSymfony/oauth2-php|2|1|1|
+|shopsys/shopsys|1||x|
+|sspooky13/yaml-standards|2|1|1|
+|brefphp/extra-php-extensions|1|x||
+|monsieurbiz/SyliusRichEditorPlugin|1||x|
+|symfony/symfony|6|3|3|
+|microsoft/winget-pkgs|2||x|
+|symfony/flex|1||x|
+|rectorphp/rector|2|1|1|
+|api-platform/*|6||6|
+|Sylius/*|9|2|6|
+|JetBrains/swot|3|2|1|
+|FriendsOfSylius/SyliusImportExportPlugin|10|8||
+|||||
+|||||
+
 ## LA PR(s)
 
 - Open collective APIP 2.7 : https://opencollective.com/api-platform/projects/27-lts
