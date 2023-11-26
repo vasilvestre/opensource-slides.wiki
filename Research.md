@@ -144,3 +144,5 @@ Il existe une distinction entre ces deux notions, le (mvnt log libre) est impré
 
 > [!IMPORTANT]
 > Si vous pensez que la liberté et la communauté sont importantes en soi, rejoignez-nous en utilisant fièrement le terme « logiciel libre » et aidez à faire passer le message.
+
+> En janvier 2022, un contributeur corrompt des fichiers de bibliothèques open source sur GitHub et le registre de logiciels npm - faker.js et colors.js en introduisant une boucle infinie dans son code source afin de protester contre l'utilisation gratuite de son travail par de grosses entreprises informatique sans contrepartie financière pour son travail bénévole.
