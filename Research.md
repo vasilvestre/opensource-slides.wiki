@@ -7,7 +7,7 @@
 - Être acteur des outils qu'on utilise
 - Faire de son outil ce dont on rêvait
 
-## Premières PR
+# Premières PR
 
 ### Première année de dev !
 https://github.com/JetBrains/swot/pull/1705
@@ -67,7 +67,7 @@ function isEven(int $x) {
 ?>
 ```
 
-## Total de PR closes
+# Total de PR closes
 
 | Repo                                           | Nb  | Accepté |
 | ---------------------------------------------- | --- | ------- |
@@ -92,7 +92,7 @@ function isEven(int $x) {
 
 53% de PR mergés !
 
-### Les obstacles
+# Les obstacles
 
 - Le temps
   - loic = 132 PR merged sur sylius/, 20 min par jour
@@ -102,7 +102,7 @@ function isEven(int $x) {
 - Peur du jugement
 - Manque de documentation
 
-## LA PR(s)
+# LA PR(s)
 
 - Open collective APIP 2.7 : https://opencollective.com/api-platform/projects/27-lts
 
