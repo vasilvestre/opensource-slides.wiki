@@ -69,25 +69,38 @@ function isEven(int $x) {
 
 ## Total de PR closes
 
-|Repo|Nb|Accepté|Refusé|
-|symplify/package-builder|1||x|
-|shopsys/coding-standards|1||x|
-|Dukecity/CommandSchedulerBundle|1|x||
-|FriendsOfSymfony/oauth2-php|2|1|1|
-|shopsys/shopsys|1||x|
-|sspooky13/yaml-standards|2|1|1|
-|brefphp/extra-php-extensions|1|x||
-|monsieurbiz/SyliusRichEditorPlugin|1||x|
-|symfony/symfony|6|3|3|
-|microsoft/winget-pkgs|2||x|
-|symfony/flex|1||x|
-|rectorphp/rector|2|1|1|
-|api-platform/*|6||6|
-|Sylius/*|9|2|6|
-|JetBrains/swot|3|2|1|
-|FriendsOfSylius/SyliusImportExportPlugin|10|8||
-|||||
-|||||
+| Repo                                           | Nb  | Accepté |
+| ---------------------------------------------- | --- | ------- |
+| FriendsOfSylius/SyliusImportExportPlugin      | 10  | 8       |
+| Sylius/*                                      | 10  | 2       |
+| symfony/*                                     | 9   | 5       |
+| api-platform/*                                | 6   | 6       |
+| EasyCorp/EasyAdminBundle                      | 3   | 3       |
+| JetBrains/swot                                | 3   | 2       |
+| FriendsOfSymfony/oauth2-php                   | 2   | 1       |
+| rectorphp/rector                              | 2   | 1       |
+| sspooky13/yaml-standards                      | 2   | 1       |
+| microsoft/winget-pkgs                         | 2   | 0       |
+| lexik/LexikJWTAuthenticationBundle            | 2   | 0       |
+| Dukecity/CommandSchedulerBundle               | 1   | 1       |
+| brefphp/extra-php-extensions                  | 1   | 1       |
+| symfony/flex                                  | 1   | 0       |
+| monsieurbiz/SyliusRichEditorPlugin            | 1   | 0       |
+| shopsys/coding-standards                      | 1   | 0       |
+| symplify/package-builder                      | 1   | 0       |
+| shopsys/shopsys                               | 1   | 0       |
+
+53% de PR mergés !
+
+### Les obstacles
+
+- Le temps
+  - loic = 132 PR merged sur sylius/, 20 min par jour
+- Complexité
+  - accompagnement
+  - mais une vraie barrière !
+- Peur du jugement
+- Manque de documentation
 
 ## LA PR(s)
 
