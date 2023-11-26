@@ -1,11 +1,19 @@
+# L'open source ?
+
+> N'importe qui peut voir, modifier et distribuer le code à sa convenance.
+
+## Qu'est-ce qu'on définit comme une participation ?
+
+- PR/MR
+- Code, documentation, feature ou fix.
+- Mais aussi un peu ouvrir un bug report ? Lancer une discussion ?
+
 # Motivation
 
-- Sensation d'appartenir à plus qu'une entreprise
-- Sensation d'aider plus qu'une entreprise
-- Sensation d'oeuvrer pour la communauté
-- Apprendre sur une technologie
-- Être acteur des outils qu'on utilise
-- Faire de son outil ce dont on rêvait
+- Sensation d'aider/appartenir à plus qu'une entreprise : on touche une communauté + vaste
+- Sensation d'oeuvrer pour la communauté : engagement envers un bien commun
+- Apprendre sur une technologie : opportunité d'apprentissage
+- Être acteur des outils qu'on utilise : influencer directements les outils qu'on utilise
 
 # Premières PR
 
@@ -99,8 +107,10 @@ function isEven(int $x) {
 - Complexité
   - accompagnement
   - mais une vraie barrière !
-- Peur du jugement
-- Manque de documentation
+- Peur du jugement : commun mais surmontable.
+- Manque de documentation : un réel défi
+
+## Comment s'y mettre ?
 
 # LA PR(s)
 
@@ -123,3 +133,14 @@ ___
 ___
 ### PR behat : https://github.com/api-platform/core/pull/5953
 ![image](https://github.com/vasilvestre/opensource-slides/assets/17164385/0eabb0d4-a985-42ad-b35b-afde4956851a)
+
+# Conclusion (politique)
+
+## Le mouvement du logiciel libre
+
+Il existe une distinction entre ces deux notions, le (mvnt log libre) est imprégné d'une philosophie politique, mettant l'accent sur la liberté de l'utilisateur, le contrôle du logiciel utilisé et la lutte contre les restrictions imposés par les logiciels propriétaires. 
+
+> Ce point de vue ne prend en compte que les avantages pratiques des logiciels libres et évite soigneusement les questions plus fondamentales de liberté et de solidarité sociale que soulève le mouvement du logiciel libre. - Gnu org
+
+> [!IMPORTANT]
+> Si vous pensez que la liberté et la communauté sont importantes en soi, rejoignez-nous en utilisant fièrement le terme « logiciel libre » et aidez à faire passer le message.
